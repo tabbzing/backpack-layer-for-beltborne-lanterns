@@ -1,0 +1,36 @@
+.gradle
+build
+run
+runs
+out
+bin
+.idea/*
+*.iml
+*.ipr
+*.iws
+.classpath
+.project
+.settings
+run-join
+run-server
+
+# third-party jars (copied locally, not redistributed)
+libs/
+
+# editor / OS files
+.vscode/
+Thumbs.db
+desktop.ini
+.DS_Store
+*.log
+
+# local secrets (never commit tokens)
+.env
+*.token
+
+# private notes (local only)
+VEROEFFENTLICHEN.md
+MODRINTH.md
+PLAN.md
+CLAUDE.md
+ANALYSE.md

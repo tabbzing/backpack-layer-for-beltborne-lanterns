@@ -1,0 +1,11 @@
+Beltborne Lanterns: Backpack Layer
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This addon is built for and depends on "Beltborne Lanterns" by 0xCoDSnet
+(https://github.com/0xCoDSnet/Beltborne-Lanterns, Apache-2.0).
+Its project layout follows "Beltborne Lanterns: Accessories Layer" by 0xCoDSnet
+(https://github.com/0xCoDSnet/Beltborne-Lanterns-Accessories-Layer, Apache-2.0).
+No source code of Beltborne Lanterns is redistributed in this jar.
+
+Optional integrations (not bundled): Sophisticated Backpacks / Sophisticated Core
+by P3pp3rF1y, Curios API by TheIllusiveC4.

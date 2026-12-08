@@ -1,0 +1,148 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.140'
+    id 'com.modrinth.minotaur' version '2.8.8'
+}
+
+group = maven_group
+version = mod_version
+
+base {
+    archivesName = mod_id
+}
+
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(21)
+}
+
+repositories {
+    mavenLocal()                                   // Beltborne Lanterns (publishToMavenLocal)
+    maven { url = 'https://maven.shedaniel.me/' }  // Cloth Config
+    maven { url = 'https://maven.neoforged.net/releases/' }
+}
+
+neoForge {
+    version = neoforge_version
+
+    runs {
+        client {
+            client()
+            gameDirectory = project.file('run')
+        }
+        // Second dev client that joins the dev server (runServer) directly – for multiplayer tests.
+        clientJoin {
+            client()
+            gameDirectory = project.file('run-join')
+            programArguments.addAll('--username', 'Dev2', '--quickPlayMultiplayer', 'localhost')
+        }
+        server {
+            server()
+            gameDirectory = project.file('run-server')
+            programArgument '--nogui'
+        }
+    }
+
+    mods {
+        "${mod_id}" {
+            sourceSet(sourceSets.main)
+        }
+    }
+}
+
+def libJar = { String prop -> files("libs/${project.property(prop)}") }
+
+dependencies {
+    // Beltborne Lanterns – required. On the classpath for compile and dev runs, not bundled.
+    implementation "net.oxcodsnet.beltborne_lanterns.neoforge:beltborne_lanterns-neoforge-mc${minecraft_version}:${beltborne_lanterns_version}"
+    // Cloth Config – required by Beltborne at runtime
+    runtimeOnly "me.shedaniel.cloth:cloth-config-neoforge:${cloth_config_version}"
+
+    // Optional integrations – compile against them, never bundle them
+    compileOnly libJar('sophisticatedbackpacks_jar')
+    compileOnly libJar('sophisticatedcore_jar')
+    compileOnly libJar('curios_jar')
+
+    if (project.property('dev_with_optional_mods').toBoolean()) {
+        runtimeOnly libJar('sophisticatedbackpacks_jar')
+        runtimeOnly libJar('sophisticatedcore_jar')
+        runtimeOnly libJar('curios_jar')
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 21
+}
+
+processResources {
+    def nf = neoforge_version.tokenize('.')
+    def blParts = beltborne_lanterns_version.tokenize('.')
+    def props = [
+        version                         : project.version,
+        mod_id                          : mod_id,
+        mod_name                        : mod_name,
+        mod_description                 : mod_description,
+        mod_authors                     : mod_authors,
+        mod_license                     : mod_license,
+        minecraft_range                 : "[${minecraft_version}]",
+        neoforge_range                  : "[${nf[0]}.${nf[1]},${nf[0]}.${(nf[1] as int) + 1})",
+        beltborne_lanterns_range        : "[${beltborne_lanterns_min_version},${blParts[0]}.${(blParts[1] as int) + 1}.0)",
+    ]
+    inputs.properties(props)
+    filesMatching('META-INF/neoforge.mods.toml') { expand(props) }
+}
+
+jar {
+    archiveFileName = "${mod_id}-${project.version}-neoforge+${minecraft_version}.jar"
+    from('LICENSE', 'NOTICE')
+}
+
+// ====================== Modrinth ======================
+// Token: environment variable MODRINTH_TOKEN (never put it into this project).
+// Upload a version:            gradlew modrinth
+// Update the project page text: gradlew modrinthSyncBody
+def changelogForVersion = { String ver ->
+    def f = file('CHANGELOG.md')
+    if (!f.exists()) return ''
+    def out = []
+    def inSection = false
+    for (String line : f.readLines()) {
+        if (line.startsWith('## ')) {
+            if (inSection) break
+            inSection = line.contains("[${ver}]")
+            continue
+        }
+        if (inSection) out << line
+    }
+    return out.join('\n').trim()
+}
+
+modrinth {
+    token = System.getenv('MODRINTH_TOKEN')
+    projectId = modrinth_project_id
+    versionNumber = "${project.version}-neoforge"
+    versionName = "${mod_name} ${project.version} (NeoForge ${minecraft_version})"
+    versionType = modrinth_version_type
+    uploadFile = jar
+    gameVersions = [minecraft_version]
+    loaders = ['neoforge']
+    changelog = changelogForVersion(project.version.toString())
+    syncBodyFrom = providers.provider { def f = file('MODRINTH.md'); f.exists() ? f.text : null }
+    dependencies {
+        required.project 'beltborne-lanterns'
+        optional.project 'sophisticated-backpacks'
+        optional.project 'curios'
+    }
+}
+
+tasks.named('modrinth') {
+    dependsOn tasks.named('build')
+    doFirst {
+        if (!System.getenv('MODRINTH_TOKEN')) {
+            throw new GradleException('MODRINTH_TOKEN is not set - see VEROEFFENTLICHEN.md')
+        }
+        if (modrinth_project_id == 'CHANGE_ME') {
+            throw new GradleException('Set modrinth_project_id in gradle.properties - see VEROEFFENTLICHEN.md')
+        }
+    }
+}

@@ -1,0 +1,13 @@
+{
+  "bl_backpack_layer.configuration.title": "Backpack Layer",
+  "bl_backpack_layer.configuration.section.bl.backpack.layer.client.toml": "Client",
+  "bl_backpack_layer.configuration.section.bl.backpack.layer.client.toml.title": "Backpack Layer – Client",
+  "bl_backpack_layer.configuration.enabled": "Lantern on backpack",
+  "bl_backpack_layer.configuration.side": "Side",
+  "bl_backpack_layer.configuration.sideDistance": "Side distance (px)",
+  "bl_backpack_layer.configuration.height": "Height below shoulders (px)",
+  "bl_backpack_layer.configuration.backDistance": "Distance behind body (px)",
+  "bl_backpack_layer.configuration.followArmorShift": "Follow chestplate shift (Curios)",
+  "bl_backpack_layer.configuration.shaderHandLight": "Shader hand light for attached lantern",
+  "bl_backpack_layer.configuration.lightDiagnostics": "Light diagnostics log"
+}
