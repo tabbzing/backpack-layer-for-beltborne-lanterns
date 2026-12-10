@@ -1,8 +1,8 @@
-package de.dawnofberk.bl_backpack_layer.backpack;
+package io.github.tabbzing.bl_backpack_layer.backpack;
 
-import de.dawnofberk.bl_backpack_layer.client.ClientPlacements;
-import de.dawnofberk.bl_backpack_layer.config.BackpackLayerConfig;
-import de.dawnofberk.bl_backpack_layer.net.Placement;
+import io.github.tabbzing.bl_backpack_layer.client.ClientPlacements;
+import io.github.tabbzing.bl_backpack_layer.config.BackpackLayerConfig;
+import io.github.tabbzing.bl_backpack_layer.net.Placement;
 import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.entity.LivingEntity;
 import net.oxcodsnet.beltborne_lanterns.common.config.BLConfig;

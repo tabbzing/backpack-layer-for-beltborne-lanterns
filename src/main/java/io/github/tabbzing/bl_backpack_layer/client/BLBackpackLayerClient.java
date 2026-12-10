@@ -1,7 +1,7 @@
-package de.dawnofberk.bl_backpack_layer.client;
+package io.github.tabbzing.bl_backpack_layer.client;
 
-import de.dawnofberk.bl_backpack_layer.BLBackpackLayer;
-import de.dawnofberk.bl_backpack_layer.config.BackpackLayerConfig;
+import io.github.tabbzing.bl_backpack_layer.BLBackpackLayer;
+import io.github.tabbzing.bl_backpack_layer.config.BackpackLayerConfig;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.ModContainer;
 import net.neoforged.fml.config.ModConfig;

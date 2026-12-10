@@ -1,4 +1,4 @@
-package de.dawnofberk.bl_backpack_layer.backpack;
+package io.github.tabbzing.bl_backpack_layer.backpack;
 
 /** Where a worn backpack was found on a player. */
 public enum BackpackSource {

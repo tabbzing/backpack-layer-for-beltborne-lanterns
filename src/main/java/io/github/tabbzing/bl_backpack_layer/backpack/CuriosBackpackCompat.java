@@ -1,4 +1,4 @@
-package de.dawnofberk.bl_backpack_layer.backpack;
+package io.github.tabbzing.bl_backpack_layer.backpack;
 
 import java.util.function.Predicate;
 import net.minecraft.world.entity.LivingEntity;

@@ -1,6 +1,6 @@
-package de.dawnofberk.bl_backpack_layer.net;
+package io.github.tabbzing.bl_backpack_layer.net;
 
-import de.dawnofberk.bl_backpack_layer.server.ServerPlacements;
+import io.github.tabbzing.bl_backpack_layer.server.ServerPlacements;
 import net.minecraft.network.protocol.common.custom.CustomPacketPayload;
 import net.minecraft.server.level.ServerPlayer;
 import net.neoforged.neoforge.network.PacketDistributor;
@@ -29,7 +29,7 @@ public final class BLNetwork {
         // The lambda keeps client classes from being loaded on a dedicated server.
         registrar.playToClient(PlacementSyncPayload.TYPE, PlacementSyncPayload.STREAM_CODEC,
                 (payload, ctx) -> ctx.enqueueWork(() ->
-                        de.dawnofberk.bl_backpack_layer.client.ClientPlacements.onSync(payload)));
+                        io.github.tabbzing.bl_backpack_layer.client.ClientPlacements.onSync(payload)));
     }
 
     public static boolean canSend(ServerPlayer player, CustomPacketPayload.Type<?> type) {

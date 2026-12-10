@@ -1,4 +1,4 @@
-package de.dawnofberk.bl_backpack_layer.config;
+package io.github.tabbzing.bl_backpack_layer.config;
 
 import net.neoforged.neoforge.common.ModConfigSpec;
 

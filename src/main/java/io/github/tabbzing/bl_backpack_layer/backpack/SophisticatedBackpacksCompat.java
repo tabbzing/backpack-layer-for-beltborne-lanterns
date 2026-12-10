@@ -1,4 +1,4 @@
-package de.dawnofberk.bl_backpack_layer.backpack;
+package io.github.tabbzing.bl_backpack_layer.backpack;
 
 import net.minecraft.world.item.ItemStack;
 import net.p3pp3rf1y.sophisticatedbackpacks.backpack.BackpackItem;

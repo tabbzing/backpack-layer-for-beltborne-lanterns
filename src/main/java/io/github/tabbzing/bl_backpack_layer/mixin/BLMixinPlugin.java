@@ -1,4 +1,4 @@
-package de.dawnofberk.bl_backpack_layer.mixin;
+package io.github.tabbzing.bl_backpack_layer.mixin;
 
 import java.util.List;
 import java.util.Set;

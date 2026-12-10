@@ -1,10 +1,10 @@
-package de.dawnofberk.bl_backpack_layer.mixin;
+package io.github.tabbzing.bl_backpack_layer.mixin;
 
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
 import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
 import com.llamalad7.mixinextras.sugar.Local;
 import com.mojang.blaze3d.vertex.PoseStack;
-import de.dawnofberk.bl_backpack_layer.backpack.BackpackAnchor;
+import io.github.tabbzing.bl_backpack_layer.backpack.BackpackAnchor;
 import net.minecraft.world.entity.LivingEntity;
 import net.oxcodsnet.beltborne_lanterns.common.client.LanternBeltFeatureRenderer;
 import org.joml.Vector3f;

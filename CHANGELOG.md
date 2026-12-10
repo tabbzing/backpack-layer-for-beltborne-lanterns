@@ -1,5 +1,8 @@
 # Changelog
 
+## [0.2.3] - 2026-12-10
+- Neutral Java package name (`io.github.tabbzing.bl_backpack_layer`) and author. No gameplay change; mod ID, config files and server compatibility stay the same.
+
 ## [0.2.2] - 2026-12-08
 - **Smoother light with Iris shaders:** the attached lantern (belt or backpack) now also feeds the shader's handheld light, like a held lantern. This removes the visible light flickering while moving with shader packs such as Complementary. Own lantern only; config option `shaderHandLight` (on by default). Does nothing without Iris.
 - Optional troubleshooting log (`lightDiagnostics`, off by default).

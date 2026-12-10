@@ -1,7 +1,7 @@
-package de.dawnofberk.bl_backpack_layer.client;
+package io.github.tabbzing.bl_backpack_layer.client;
 
-import de.dawnofberk.bl_backpack_layer.BLBackpackLayer;
-import de.dawnofberk.bl_backpack_layer.config.BackpackLayerConfig;
+import io.github.tabbzing.bl_backpack_layer.BLBackpackLayer;
+import io.github.tabbzing.bl_backpack_layer.config.BackpackLayerConfig;
 import java.lang.reflect.Method;
 import java.util.UUID;
 import net.minecraft.client.Minecraft;

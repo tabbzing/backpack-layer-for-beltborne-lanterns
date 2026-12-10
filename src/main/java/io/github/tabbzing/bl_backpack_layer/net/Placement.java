@@ -1,4 +1,4 @@
-package de.dawnofberk.bl_backpack_layer.net;
+package io.github.tabbzing.bl_backpack_layer.net;
 
 import io.netty.buffer.ByteBuf;
 import net.minecraft.network.codec.ByteBufCodecs;

@@ -1,9 +1,9 @@
-package de.dawnofberk.bl_backpack_layer.client;
+package io.github.tabbzing.bl_backpack_layer.client;
 
-import de.dawnofberk.bl_backpack_layer.config.BackpackLayerConfig;
-import de.dawnofberk.bl_backpack_layer.net.Placement;
-import de.dawnofberk.bl_backpack_layer.net.PlacementSyncPayload;
-import de.dawnofberk.bl_backpack_layer.net.PlacementUpdatePayload;
+import io.github.tabbzing.bl_backpack_layer.config.BackpackLayerConfig;
+import io.github.tabbzing.bl_backpack_layer.net.Placement;
+import io.github.tabbzing.bl_backpack_layer.net.PlacementSyncPayload;
+import io.github.tabbzing.bl_backpack_layer.net.PlacementUpdatePayload;
 import java.util.Map;
 import java.util.UUID;
 import java.util.concurrent.ConcurrentHashMap;

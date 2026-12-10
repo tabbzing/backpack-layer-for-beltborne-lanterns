@@ -1,7 +1,7 @@
 {
   "required": true,
-  "package": "de.dawnofberk.bl_backpack_layer.mixin",
-  "plugin": "de.dawnofberk.bl_backpack_layer.mixin.BLMixinPlugin",
+  "package": "io.github.tabbzing.bl_backpack_layer.mixin",
+  "plugin": "io.github.tabbzing.bl_backpack_layer.mixin.BLMixinPlugin",
   "compatibilityLevel": "JAVA_21",
   "minVersion": "0.8",
   "mixins": [],

@@ -1,9 +1,9 @@
-package de.dawnofberk.bl_backpack_layer;
+package io.github.tabbzing.bl_backpack_layer;
 
 import com.mojang.logging.LogUtils;
-import de.dawnofberk.bl_backpack_layer.client.BLBackpackLayerClient;
-import de.dawnofberk.bl_backpack_layer.net.BLNetwork;
-import de.dawnofberk.bl_backpack_layer.server.BLServerEvents;
+import io.github.tabbzing.bl_backpack_layer.client.BLBackpackLayerClient;
+import io.github.tabbzing.bl_backpack_layer.net.BLNetwork;
+import io.github.tabbzing.bl_backpack_layer.server.BLServerEvents;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.ModContainer;
 import net.neoforged.fml.ModList;

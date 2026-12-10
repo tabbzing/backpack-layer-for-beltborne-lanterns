@@ -1,6 +1,6 @@
-package de.dawnofberk.bl_backpack_layer.mixin;
+package io.github.tabbzing.bl_backpack_layer.mixin;
 
-import de.dawnofberk.bl_backpack_layer.client.LightDiagnostics;
+import io.github.tabbzing.bl_backpack_layer.client.LightDiagnostics;
 import java.util.UUID;
 import net.minecraft.resources.ResourceLocation;
 import net.oxcodsnet.beltborne_lanterns.common.client.BeltLanternClientLifecycle;

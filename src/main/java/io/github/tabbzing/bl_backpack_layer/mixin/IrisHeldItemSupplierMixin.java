@@ -1,6 +1,6 @@
-package de.dawnofberk.bl_backpack_layer.mixin;
+package io.github.tabbzing.bl_backpack_layer.mixin;
 
-import de.dawnofberk.bl_backpack_layer.client.ShaderHandLight;
+import io.github.tabbzing.bl_backpack_layer.client.ShaderHandLight;
 import net.minecraft.world.InteractionHand;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Pseudo;

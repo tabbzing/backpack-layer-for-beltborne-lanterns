@@ -1,6 +1,6 @@
-package de.dawnofberk.bl_backpack_layer.net;
+package io.github.tabbzing.bl_backpack_layer.net;
 
-import de.dawnofberk.bl_backpack_layer.BLBackpackLayer;
+import io.github.tabbzing.bl_backpack_layer.BLBackpackLayer;
 import io.netty.buffer.ByteBuf;
 import net.minecraft.network.codec.StreamCodec;
 import net.minecraft.network.protocol.common.custom.CustomPacketPayload;

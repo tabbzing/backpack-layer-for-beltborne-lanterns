@@ -1,6 +1,6 @@
-package de.dawnofberk.bl_backpack_layer.backpack;
+package io.github.tabbzing.bl_backpack_layer.backpack;
 
-import de.dawnofberk.bl_backpack_layer.BLBackpackLayer;
+import io.github.tabbzing.bl_backpack_layer.BLBackpackLayer;
 import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.item.ItemStack;

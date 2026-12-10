@@ -1,6 +1,6 @@
-package de.dawnofberk.bl_backpack_layer.client;
+package io.github.tabbzing.bl_backpack_layer.client;
 
-import de.dawnofberk.bl_backpack_layer.config.BackpackLayerConfig;
+import io.github.tabbzing.bl_backpack_layer.config.BackpackLayerConfig;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.player.LocalPlayer;
 import net.minecraft.world.item.Item;

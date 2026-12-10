@@ -1,4 +1,4 @@
-package de.dawnofberk.bl_backpack_layer.server;
+package io.github.tabbzing.bl_backpack_layer.server;
 
 import net.minecraft.server.level.ServerPlayer;
 import net.neoforged.neoforge.common.NeoForge;
